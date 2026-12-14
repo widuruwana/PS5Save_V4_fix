@@ -273,8 +273,8 @@ static uint64_t g_file_cap = MAX_FILE_SZ;   /* per-file limit, 0 = none */
 static int g_daily = 0;                     /* daily_snapshots_to_keep=N, 0 = off */
 
 /* notifications=all|summary|errors. Problems and launch messages are always
- * shown; summary drops the start and progress popups; errors also drops
- * "Backup complete" (except after recovering from a failed pass). */
+ * shown; summary drops the start, progress and "postponed" popups; errors
+ * also drops "Backup complete" (except after recovering from a failed pass). */
 enum {NOTIFY_ERRORS, NOTIFY_SUMMARY, NOTIFY_ALL};
 static int g_notify = NOTIFY_ALL;
 static int g_ps4saves = 0;
